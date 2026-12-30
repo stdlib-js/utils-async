@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-06)
+## Unreleased (2026-12-30)
 
 <section class="issues">
 
@@ -24,6 +24,9 @@ A total of 5 issues were closed in this release:
 
 <details>
 
+-   [`44e14fd`](https://github.com/stdlib-js/stdlib/commit/44e14fde307103be99cb3c4e0e00a99f6061d77e) - **docs:** update examples [(#18047)](https://github.com/stdlib-js/stdlib/pull/18047) _(by stdlib-bot)_
+-   [`0053b6a`](https://github.com/stdlib-js/stdlib/commit/0053b6a7ab89e05e1dde62d1050b021aa84d56d6) - **docs:** fix examples in `utils/async` TypeScript declarations [(#17990)](https://github.com/stdlib-js/stdlib/pull/17990) _(by DaKsH, Athan Reines)_
+-   [`92849a5`](https://github.com/stdlib-js/stdlib/commit/92849a5f92f04b012913d2d75085495555756066) - **chore:** add keywords [(#17166)](https://github.com/stdlib-js/stdlib/pull/17166) _(by Philipp Burckhardt)_
 -   [`72b23ea`](https://github.com/stdlib-js/stdlib/commit/72b23ea594cad1265cd358ade0e366d682f5858d) - **chore:** clean-up [(#14383)](https://github.com/stdlib-js/stdlib/pull/14383) _(by Philipp Burckhardt)_
 -   [`1396582`](https://github.com/stdlib-js/stdlib/commit/1396582a1c2c075d60f79d72115145b5ee2dd245) - **chore:** fix JavaScript lint errors [(#11211)](https://github.com/stdlib-js/stdlib/pull/11211) _(by Jean Carlos Vargas, Athan Reines)_
 -   [`1c95150`](https://github.com/stdlib-js/stdlib/commit/1c9515034550374b8759dcaf681c6cbc99d47030) - **docs:** fix errors and inconsistencies in `@stdlib/utils` TypeScript declarations [(#12391)](https:-/github.com/stdlib-js/stdlib/pull/12391) _(by Philipp Burckhardt, Athan Reines)_
@@ -46,10 +49,11 @@ A total of 5 issues were closed in this release:
 
 ### Contributors
 
-A total of 8 people contributed to this release. Thank you to the following contributors:
+A total of 9 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Bhumika Sudarshani
+-   DaKsH
 -   Jean Carlos Vargas
 -   Karan Anand
 -   Partha Das
